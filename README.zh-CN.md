@@ -38,17 +38,9 @@ Screen Watcher 以**绝对隐私**为核心设计原则：
 
 ## 工作原理
 
-```
-┌─────────────────────────────────────────────────────────────┐
-│  ScreenCaptureKit     截取前台窗口                            │
-│         ↓                                                    │
-│  本地 VLM (Ollama)    从截图中提取语义内容                      │
-│         ↓                                                    │
-│  去重 + 过滤           MD5 图片哈希 + 文本相似度                │
-│         ↓                                                    │
-│  ~/screen-watcher/    追加写入 YYYY-MM-DD.jsonl               │
-└─────────────────────────────────────────────────────────────┘
-```
+<p align="center">
+  <img src="docs/how-it-works.png" alt="Screen Watcher 工作原理" width="800">
+</p>
 
 任何应用，任何窗口。你能看到的，Screen Watcher 都能捕获和理解。
 

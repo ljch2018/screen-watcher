@@ -38,17 +38,9 @@ Screen Watcher is designed with **absolute privacy** as a core principle:
 
 ## How it works
 
-```
-┌─────────────────────────────────────────────────────────────┐
-│  ScreenCaptureKit     capture foreground window              │
-│         ↓                                                    │
-│  Local VLM (Ollama)   extract semantic content from image    │
-│         ↓                                                    │
-│  Dedup + Filter       MD5 image hash + text similarity       │
-│         ↓                                                    │
-│  ~/screen-watcher/    append to YYYY-MM-DD.jsonl             │
-└─────────────────────────────────────────────────────────────┘
-```
+<p align="center">
+  <img src="docs/how-it-works.png" alt="How Screen Watcher Works" width="800">
+</p>
 
 Any app, any window. If you can see it, Screen Watcher can capture and understand it.
 
