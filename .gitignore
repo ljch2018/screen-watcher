@@ -1,0 +1,18 @@
+# Compiled Swift binary
+src/screen_capture
+
+# Python cache
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store
+
+# Screenshots
+*.png
+
+# Claude Code
+.claude/
+
+# Pytest
+.pytest_cache/
