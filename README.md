@@ -1,6 +1,6 @@
 # Screen Watcher — AI-Powered Screen Memory
 
-[中文文档](README.zh-CN.md)
+[中文文档](readme_cn.md)
 
 <p align="center">
   <img src="https://img.shields.io/badge/macOS-14%2B-black?style=for-the-badge&logo=apple&logoColor=white" alt="macOS">
@@ -144,7 +144,7 @@ python3 -m pytest tests/ -v
 ```
 screen-watcher/
 ├── README.md                     # English documentation
-├── README.zh-CN.md               # Chinese documentation
+├── readme_cn.md                  # Chinese documentation
 ├── src/
 │   ├── collect.py                # Main collector: scheduling, dedup, storage
 │   └── screen_capture.swift      # Foreground window capture (ScreenCaptureKit + Vision)
