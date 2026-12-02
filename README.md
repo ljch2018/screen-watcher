@@ -22,7 +22,7 @@
 
 ---
 
-## Privacy first
+## Privacy First
 
 Screen Watcher is designed with **absolute privacy** as a core principle:
 
